@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 30px;
+}
+
+.parent{
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    margin: 10px;
+}
+
+
+
+.parent2{
+    background-color:chocolate;
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    height: 600px;
+    margin-left: 10px;
+}
+
+.content{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.cd1{
+    background-color: yellow;
+    height: 40px;
+    width:100px;
+    padding: 10px;
+    margin: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.cd2{
+    background-color: coral;
+    height: 40px;
+    width: 100px;
+    padding: 10px;
+    margin: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.cd3{
+    background-color: cornflowerblue;
+    width: 100px;
+    padding: 10px;
+    margin: 10px;
+    height: 40px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.cd4{
+    background-color: coral;
+    text-align: center;
+    font-size: 20px ;
+    height: 40px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.cd5{
+    background-color:rgb(2, 244, 2);
+    width: 100px;
+    padding: 10px;
+    margin-left:25px ;
+    margin-bottom: 10px;
+    height: 40px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.cd6{
+
+    background-color:rgb(2, 244, 2);
+    width: 100px;
+    padding: 10px;
+    margin-left: 25px ;
+    height: 40px;
+    font-size: 20px;
+    text-align: center;
+}
+.main{
+    background-color:cornflowerblue;
+    margin-left:10px ;
+    width: 1350px;
+    height: 259px;
+}
+.cd7{
+    background-color:blue;
+     text-align: center;
+    font-size: 20px ;
+    height: 40px;
+    width: px;
+    padding: 10px;
+}
+
+.cd8{
+    background-color: crimson;
+    margin: 10px;
+    text-align: center;
+    height: 40px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.midle{
+    display: flex;
+    justify-content: center;
+}
+
+.cd9{
+    background-color:rgb(111, 0, 255) ;
+    width: 49%;
+    height: 150px;
+    text-align: center;
+    padding: 60px;
+    margin-right: 10px;
+}
+
+.cd10{
+    background-color:blueviolet ;
+    width: 49%;
+    height: 150px;
+    padding:60px ;
+    text-align: center;
+}
+
+.card{
+    background-color:dodgerblue;
+    margin-top: 20px;
+    width: 1350px;
+    height: 290px;
+    padding: 10px
+    
+}
+.cd11{
+  background-color: yellow;
+ 
+    height: 40px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.midlle{
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center
+     
+}
+
+.cd12{
+    background-color:chocolate;
+    width: 50%;
+    height: 200px;
+    text-align: center;
+    padding: 80px;
+    margin:10px;
+}
+
+.cd13{
+    background-color: cadetblue;
+    width: 50%;
+    height: 200px ;
+    padding: 80px;
+    text-align: center;
+}
+
+.cd14{
+    background-color: darkcyan;
+    width: 50%;
+    height: 200px;
+    text-align: center;
+    padding: 80px;
+    margin: 10px;
+}
